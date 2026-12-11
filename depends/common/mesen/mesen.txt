@@ -1,1 +1,1 @@
-mesen https://github.com/libretro/Mesen/archive/0102910c39ad1a62bc3f784466f3f67ca9eae335.tar.gz
+mesen https://github.com/libretro/Mesen/archive/db07fcfce64cb09e95b4c61bff39d94c457eeddb.tar.gz
